@@ -1,0 +1,9 @@
+/build/
+/target/
+*.class
+*.log
+*.war
+.settings/
+.classpath
+.project
+
